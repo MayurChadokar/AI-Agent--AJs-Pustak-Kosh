@@ -7,6 +7,8 @@ load_dotenv()
 
 from chat import ChatService
 
+import utils.transport
+import utils.session
 # Configure logging
 logging.basicConfig(
     level=logging.INFO,
